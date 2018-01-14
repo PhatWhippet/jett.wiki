@@ -1,5 +1,5 @@
 Welcome to the jett wiki!
-This was the first version of a much bigger project that that creates VDP PDFs, I created this version in early 2015 and has been diluted from part of the larger software project (Global Reach)`` based on Node.JS, C# and Perl... this has been recently simplified further, including simplifying the SQL table structure and removing the original architecture, so it can be easily engineered as a blank canvas for people with external VDP requirements.
+This was the first version of a much bigger project that creates VDP PDFs, I created this version in early 2015 and has been diluted from part of the larger software project (Global Reach)`` based on Node.JS, C# and Perl... this has been recently simplified further, including simplifying the SQL table structure and removing the original architecture, so it can be easily engineered as a blank canvas for people with external VDP requirements.
 
 Many clients liked this solution as it didn't tie them to a CRM or other "off the shelf" solutions that they may become locked into, antiquated or surplus to requirement solutions.
 
